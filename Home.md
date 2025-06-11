@@ -1,8 +1,33 @@
 # Quick Links
 
 # Systems
-[Torque](https://github.com/Orion351/hidden-worlds/wiki/Torque)
+- Environmental: [Wind] [Earthquake] [Flooding] [Locusts] [Zero-G]
+- Gameplay: [Torque](https://github.com/Orion351/hidden-worlds/wiki/Torque) [Cleanroom] [Machine Shop] [Space Exploration] [Terrestrial Exploration]
+- Space: [Large Object Collection]
+	- Components: [Flexidock]
+	- Starmap:
+	- Structures: [Space Stations] [Space Ships]
+	- Megastructures: [Dyson Ring] [Habitable Ring] [Gates]
+- Domains:
+	- Basic: [Stone] [Wood] [Metal] [Ceramics]
+	- Advanced: [Alloys] [Treated Metals] [Plastics]
+	- Subassemblies: [Electronics] [Motors] [Programs]
 
 # Places
+- Landable Surfaces
+	- Planets: [Osaul] [Dalcharra] [Qualcharra] [Alaephus]
+	- Moons: [Palea]
+	- Vanilla: [Nauvis] [Fulgora] [Gleba] [Vulcanus] [Aquilo]
+- Space Locations
+	- Stars: [Calidus]
+	- Black Holes:
+	- Neutron Stars:
+	- Galactic Core:
+	- Asteroid Belts:
 
 # Addons
+- Internal: [Piles of Stuff] [Effect Areas] [NPC Dialogue] [Starmap]
+
+- External: [P2P]
+
+- Independent: None yet
