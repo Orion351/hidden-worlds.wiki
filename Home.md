@@ -1,7 +1,7 @@
 # Quick Links
 
 # Systems
-## Torque
+[Torque](https://github.com/Orion351/hidden-worlds/wiki/Torque)
 
 # Places
 
