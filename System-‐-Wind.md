@@ -43,3 +43,11 @@ We need a Wind system managing system that can:
 - Can interact with power poles
 - Has a list of Wind-Interactable Entities when they're built on the surface. It doesn't care what the interactions are.
   - As an aside, these will be things like Wind Turbines, Sand tiles, and maybe things like Flags that will whip in the wind. See [link to Osaul, someday]
+
+# Open Questions
+- What other entities should be influenced by Wind? And if so, how?
+  - Any entity with an inventory can potentially have its contents Swept away.
+  - Inserter hand contents, too
+- Should the player have some way of gathering sand?
+- What resource(s) should be in the sand? Should there be planet-specific entities to process it?
+- Is there stuff UNDER the sand that get revealed? (I so want this; ruins of some sort)
