@@ -41,5 +41,5 @@ We need a Wind system managing system that can:
 - Can 'drop' the item where it lands, managing 'drop early from blocker' calculations as above
 - Can drop Bots and their cargo on the ground
 - Can interact with power poles
-- Has a list of Wind-Interactable Entities when they're built on the surface
-- Can interact with Special Entities like Wind Turbines, Sand tiles, and other entities that need to listen for Gusting events (?)
+- Has a list of Wind-Interactable Entities when they're built on the surface. It doesn't care what the interactions are.
+  - As an aside, these will be things like Wind Turbines, Sand tiles, and maybe things like Flags that will whip in the wind. See [link to Osaul, someday]
