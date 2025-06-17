@@ -1,7 +1,7 @@
 # Quick Links
 
 # Systems
-- Environmental: [Wind] [Earthquake] [Flooding] [Locusts] [Zero-G]
+- Environmental: [Wind](https://github.com/Orion351/hidden-worlds/wiki/System-%E2%80%90-Wind) [Earthquake] [Flooding] [Locusts] [Zero-G]
 - Gameplay: [Torque](https://github.com/Orion351/hidden-worlds/wiki/Torque) [Cleanroom] [Machine Shop] [Space Exploration] [Terrestrial Exploration]
 - Space: [Large Object Collection]
 	- Components: [Flexidock]
