@@ -5,7 +5,7 @@
 - Gameplay: [Torque](https://github.com/Orion351/hidden-worlds/wiki/Torque) [Cleanroom] [Machine Shop] [Space Exploration] [Terrestrial Exploration]
 - Space: [Large Object Collection]
 	- Components: [Flexidock](https://github.com/Orion351/hidden-worlds/wiki/Flexidoc)
-	- Starmap:
+	- [Starmap](https://github.com/Orion351/hidden-worlds/wiki/Starmap): 
 	- Structures: [Space Stations] [Space Ships]
 	- Megastructures: [Dyson Ring] [Habitable Ring] [Gates]
 - Domains:
