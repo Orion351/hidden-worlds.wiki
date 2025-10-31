@@ -1,13 +1,14 @@
 # Overview
-- The Flexidock system is a way of exchanging resources between two Space Things
+- The Flexidock system is a way of exchanging resources between two Space Entities. The conceit is that when (say) a Ship docks at a Station, a long, flexible hose connects them like an umbilical cord.
 - There are three kinds of entities:
-   - 5x5 Flexidock, which has (as compound entities) one loader and one fluid pipe on each of its 4 sides
+   - 5x5 Flexidock, which has (as compound entities) one loader and one fluid pipe on each of its 4 sides.
    - 1x1 Loader Flexiport
    - 1x1 Pipe Flexiport
-- A surface can only have 4 Loader Flexiports and 4 Pipe Flexiports on it
-- A surface with NO FLEXIPORTS can have as many Flexidocks as they want
-- A Flexidock can only connect with a single set of (up to) 4 + 4 Flexiports at a time
-- 
+- A surface can only have 4 Loader Flexiports and 4 Pipe Flexiports on it.
+- Having one Flexiport excludes having a Flexidock on that surface.
+- Surfaces have no limit to the number of Flexidocks they can have.
+- Flexidocks act as Train Stations for the purposes of Space Entities' scheduling.
+- A Flexidock can only connect with a single set of (up to) 4 + 4 Flexiports at a time, and only when a surface arrives at the Flexidock.
 - A Flexidock's Belts cannot be used in Zero-G
 - Script un/links them when:
 	- A Spaceship / Platform with Flexiports makes a scheduled arrival at a Location with a Space Station / Platform that has an available Flexidock.
