@@ -4,7 +4,7 @@
 - Environmental: [Wind](https://github.com/Orion351/hidden-worlds/wiki/System-%E2%80%90-Wind) | [Earthquake](https://github.com/Orion351/hidden-worlds/wiki/Earthquakes) | [Flooding] | [Locusts]
 - Gameplay: [Torque](https://github.com/Orion351/hidden-worlds/wiki/Torque) | [Cleanroom] | [Machine Shop] | [Space Exploration] | [Terrestrial Exploration]
 - Space: [Large Object Collection]
-	- Gravity: [Zero-G] | [Centrifugal Gravity]
+	- Gravity: [Zero-G] | [Centrifugal Gravity](https://github.com/Orion351/hidden-worlds/wiki/Centrifugal-Gravity)
 	- Components: [Flexidock](https://github.com/Orion351/hidden-worlds/wiki/Flexidoc)
 	- [Starmap](https://github.com/Orion351/hidden-worlds/wiki/Starmap): 
 	- Structures: [Space Stations] [Space Ships]
