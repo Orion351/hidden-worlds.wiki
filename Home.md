@@ -6,7 +6,7 @@
 - Space: [Large Object Collection]
 	- Gravity: [Zero-G](https://github.com/Orion351/hidden-worlds/wiki/Zero%E2%80%90G) | [Centrifugal Gravity](https://github.com/Orion351/hidden-worlds/wiki/Centrifugal-Gravity)
 	- Components: [Flexidock/Flexiport](https://github.com/Orion351/hidden-worlds/wiki/Flexidoc)
-	- [Starmap](https://github.com/Orion351/hidden-worlds/wiki/Starmap): 
+	- [Starmap](https://github.com/Orion351/hidden-worlds/wiki/Starmap)
 	- Structures: [Space Stations] [Space Ships]
 	- Megastructures: [Dyson Ring] [Habitable Ring] [Gates]
 - Domains:
