@@ -1,26 +1,26 @@
 # Quick Links
 
 # Systems
-- Environmental: [Wind](https://github.com/Orion351/hidden-worlds/wiki/System-%E2%80%90-Wind) | [Earthquake](https://github.com/Orion351/hidden-worlds/wiki/Earthquakes) | [Flooding] | [Locusts]
-- Gameplay: [Torque](https://github.com/Orion351/hidden-worlds/wiki/Torque) | [Cleanroom](https://github.com/Orion351/hidden-worlds/wiki/Cleanrooms) | [Machine Shop] | [Space Exploration] | [Terrestrial Exploration]
+- Environmental: [Wind](https://github.com/Orion351/hidden-worlds/wiki/System-%E2%80%90-Wind) | [Earthquake](https://github.com/Orion351/hidden-worlds/wiki/Earthquakes) | Flooding | Locusts
+- Gameplay: [Torque](https://github.com/Orion351/hidden-worlds/wiki/Torque) | [Cleanroom](https://github.com/Orion351/hidden-worlds/wiki/Cleanrooms) | Machine Shop | Space Exploration | Terrestrial Exploration
 - Space: [Large Object Collection]
 	- Gravity: [Zero-G](https://github.com/Orion351/hidden-worlds/wiki/Zero%E2%80%90G) | [Centrifugal Gravity](https://github.com/Orion351/hidden-worlds/wiki/Centrifugal-Gravity)
 	- Components: [Flexidock/Flexiport](https://github.com/Orion351/hidden-worlds/wiki/Flexidoc)
 	- [Starmap](https://github.com/Orion351/hidden-worlds/wiki/Starmap)
-	- Structures: [Space Stations] [Space Ships]
-	- Megastructures: [Dyson Ring] [Habitable Ring] [Gates]
+	- Structures: Space Stations | Space Ships
+	- Megastructures: Dyson Ring | Habitable Ring | Gates
 - Domains:
-	- Basic: [Stone] [Wood] [Metal] [Ceramics]
-	- Advanced: [Alloys] [Treated Metals] [Plastics]
-	- Subassemblies: [Electronics] [Motors] [Programs]
+	- Basic: Stone | Wood | Metal | Ceramics
+	- Advanced: Alloys | Treated Metals | Plastics
+	- Subassemblies: Electronics | Motors | Programs | Composits
 
 # Places
 - Landable Surfaces
-	- Planets: [Osaul] [Dalcharra] [Qualcharra] [Alaephus]
-	- Moons: [Palea]
-	- Vanilla: [Nauvis] [Fulgora] [Gleba] [Vulcanus] [Aquilo]
+	- Planets: Osaul | Dalcharra | Qualcharra | Alaephus
+	- Moons: Palea
+	- Vanilla: Nauvis | Fulgora | Gleba | Vulcanus | Aquilo
 - Space Locations
-	- Stars: [Calidus]
+	- Stars: Calidus
 	- Black Holes:
 	- Neutron Stars:
 	- Galactic Core:
