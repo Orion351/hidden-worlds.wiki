@@ -21,19 +21,24 @@ Others -- [Foundations](https://github.com/Orion351/hidden-worlds/wiki/Foundatio
 
 ## Flooring Types
 **Pure Stone**
-- Raw Stone: Gravel and Cobbled Stone can both be used as 'flooring', conferring no speed benefit but also removing speed penalties for terrain.
-- Cut Small Stones: Blocks (from cut Cobbled Stone) and Flagstones confer the smallest speed benefit possible.
-- Cut Slabs: Slabs (from cut Flagstones) confer a slightly greater benefit than Flagstones.
+- Raw Stone: Sand, Gravel and Cobbled Stone can be used as 'flooring', conferring no speed benefit but also removing speed penalties for terrain.
+- Basic Stone: Blocks (from cut Cobbled Stone) and Flagstones confer the smallest speed benefit possible.
+- Good Stone: Slabs and Large Slabs confer a slightly greater benefit than Flagstones.
 
 **Processed Blocks**
-- Cinderblocks, Fired Bricks, Flyash Blocks, etc.: "Cooked" from powdered/soft components. All convey a modest benefit to Flagstones.
-- Poured Blocks: Made from pouring concrete. This variant confers no Foundation Properties, but will not return Rubble (or whatever) when picked up.
+- Cinderblocks, Fired Bricks, Flyash Blocks, etc.: "Cooked" from powdered/soft components. All convey the same benefit as Good Stone. They may have Foundation Proeprties.
+- Poured Blocks: Made from pouring concrete. This doesn't have all the Foundation Properties of their poured counterparts, but will not return Rubble (or whatever) when picked up. Conveys the same benefit as Good Stone.
 
 **Poured Flooring**
-This uses the Foundation Pouring system. In short, you place down 'precursor' tiles -- Trench, Rebar Grid, etc. -- and then place some sort of Cement Pourer next to it to fill it gradually. These can have Foundation Properties, but return Rubble (or whatever) when picked up. See [Pouring Flooring](https://github.com/Orion351/hidden-worlds/wiki/Pouring-Flooring). 
+This uses the [Pouring Flooring](https://github.com/Orion351/hidden-worlds/wiki/Pouring-Flooring) system. In short, you place down 'precursor' tiles -- Trench, Rebar Grid, etc. -- and then place/supply a Concrete Mixer next to it to fill it gradually. Poured Foundation can have Foundation Properties that the Block versions above lack, but return Rubble (or whatever) when picked up.
 
 # Structural Intermediates
 These items may also be used as Flooring, but they are intended to be intermediates to crafting entities. Generally, this involves a shaped stone -- either cut, cooked or poured, in the shape of a Brick, Block or Slab -- that has been combined with some type of fixative like Mortar or Cement, and potentially reinforced with some sort of rebar.
+
+## Structural Properties
+These are distinct from Foundation Properties, and are meant to satisfy the needs of entity recipes. These behave analogously to Metal Properties.
+
+List of properties will come soon.
 
 # Processing
 ## Stone
@@ -61,3 +66,18 @@ Gravel -> Sand
 Sand -> Powder
 
 Large Stone Wheels are used to craft Stone Millers.
+
+## Cooked Bricks and Blocks
+Mix the ingredients to form a precursor intermediate (Firebrick Clay Lump, Flyash Powder, etc.), and shove in some sort of Furnace to cook into a Brick or Block.
+
+Thematically and in gameplay terms, Bricks and Blocks are equivalent, and the two terms are used only due to linguistic norms.
+
+These typically are made for Structural Properties.
+
+## Cement
+Cement is the glue that binds bricks and blocks. There are several recipes for Cements with different Structural Properties.
+
+## Concrete
+Concrete is a combination of Aggregate, Binder and Water. There are several recipes for Concretes with different Structural Properties. Concrete can be made into blocks and placed or poured directly; the later conveys potentially more Foundation Properties.
+
+Conceptually, Aggregate are bigger-than-sand stones that are locked in place by the Binder. When the water evaporates from the Binder, the Concrete hardens.
