@@ -13,6 +13,8 @@
 	- Basic: [Stone](https://github.com/Orion351/hidden-worlds/wiki/Stone) | Wood | Metal | Ceramics
 	- Advanced: Alloys | Treated Metals | Plastics
 	- Subassemblies: Electronics | Motors | Programs | Composits
+- Cosmetic
+	- Decoratives: Walls and Floors | Lights
 
 # Places
 - Landable Surfaces
