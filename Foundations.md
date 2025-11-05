@@ -13,4 +13,4 @@ All Foundations have some specific combination of Properties. Not all have the B
 
 Note: Most general assembling machines do not require Foundations to be placed.
 
-Property List: Basic, Earthquake Resistant, Heavy Load Bearing, Water Resistant, Corrosion Resistant, Blast Resistant
+Property List: **Basic** | **Earthquake Resistant** | **Heavy Load Bearing** | **Water Resistant** | **Corrosion Resistant** | **Blast Resistant
