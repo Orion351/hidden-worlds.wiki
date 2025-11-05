@@ -43,9 +43,9 @@ List of properties will come soon.
 # Processing
 ## Stone
 Stones come in several Types and Shapes.
-- Types: Calcite, Granite, Marble, Shale, etc.
-- Unrefined Shapes: Large Boulder, Boulder, Flagstone, Cobble, Gravel, Sand, Powder
-- Refined Shapes: Large Stone Wheel, Large Slab, Slab, Block
+- **Types**: Calcite, Granite, Marble, Shale, etc.
+- **Unrefined Shapes**: Large Boulder, Boulder, Flagstone, Cobble, Gravel, Sand, Powder
+- **Refined Shapes**: Large Stone Wheel, Large Slab, Slab, Block
 
 Flagstone, Gravel, Cobble, Large Slab, Slab and Blocks can be used for decorative Flooring.
 
