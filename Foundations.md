@@ -22,7 +22,7 @@ Property List: **Basic** | **Earthquake Resistant** | **Heavy Load Bearing** | *
 The Basic property is not ubiquitous. Not all have the Basic property; e.g. Cleanroom Floor has the property (wait for it) Cleanroom-Floor, but it doesn't have the Basic property.
 
 ## Foundation Roles
-### **Machine Placement**
+### Machine Placement
 Most general crafting machines do not require Foundations to be placed. Those that do can only be placed on Foundations that satisfy all of their Property Placement Requirements. 
 
 ### **Machine Bonus**
