@@ -1,7 +1,7 @@
 # Quick Links
 
 # Systems
-- Environmental: [Wind](https://github.com/Orion351/hidden-worlds/wiki/System-%E2%80%90-Wind) | [Earthquake](https://github.com/Orion351/hidden-worlds/wiki/Earthquakes) | Flooding | Locusts
+- Environmental Challenges: [Wind](https://github.com/Orion351/hidden-worlds/wiki/System-%E2%80%90-Wind) | [Earthquake](https://github.com/Orion351/hidden-worlds/wiki/Earthquakes) | Flooding | Locusts
 - Gameplay: 
 	- Systems: [Torque](https://github.com/Orion351/hidden-worlds/wiki/Torque) | [Pouring Flooring](https://github.com/Orion351/hidden-worlds/wiki/Pouring-Flooring)
 	- Rooms: [Cleanroom](https://github.com/Orion351/hidden-worlds/wiki/Cleanrooms) | Machine Shop 
