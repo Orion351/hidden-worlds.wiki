@@ -44,4 +44,5 @@ Most general crafting machines don't benefit from Foundation Area bonuses. Those
 ### Build on normally unbuildable terrain
 Exactly what it says on the tin.
 
-#
+# Laying Foundation
+Most Foundation is put down / picked up like any other tile. However, some must be Poured. See Pouring Flooring.
