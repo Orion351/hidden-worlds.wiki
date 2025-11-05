@@ -17,7 +17,7 @@ Hidden Worlds adds several types of Flooring. Some benefit to the Engineer in so
 - Movement Speed / lack of terrain movement penalty
 - Crafting Unlock or Bonus (used for progression)
 
-Others -- [Foundations](https://github.com/Orion351/hidden-worlds/wiki/Foundations) -- influence machines placed atop in some way.
+[Foundations](https://github.com/Orion351/hidden-worlds/wiki/Foundations) -- Flooring with Flooring Properties -- influence machines placed atop in some way.
 
 ## Flooring Types
 **Pure Stone**
