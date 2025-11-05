@@ -10,7 +10,7 @@
 	- Structures: Space Stations | Space Ships
 	- Megastructures: Dyson Ring | Habitable Ring | Gates
 - Domains:
-	- Basic: Stone | Wood | Metal | Ceramics
+	- Basic: [Stone](https://github.com/Orion351/hidden-worlds/wiki/Stone) | Wood | Metal | Ceramics
 	- Advanced: Alloys | Treated Metals | Plastics
 	- Subassemblies: Electronics | Motors | Programs | Composits
 
