@@ -20,16 +20,16 @@ Hidden Worlds adds several types of Flooring. Some benefit to the Engineer in so
 [Foundations](https://github.com/Orion351/hidden-worlds/wiki/Foundations) -- Flooring with Flooring Properties -- influence machines placed atop in some way.
 
 ## Flooring Types
-**Pure Stone**
-- Raw Stone: Sand, Gravel and Cobbled Stone can be used as 'flooring', conferring no speed benefit but also removing speed penalties for terrain.
-- Basic Stone: Blocks (from cut Cobbled Stone) and Flagstones confer the smallest speed benefit possible.
-- Good Stone: Slabs and Large Slabs confer a slightly greater benefit than Flagstones.
+### Pure Stone
+- **Raw Stone**: Sand, Gravel and Cobbled Stone can be used, conferring no speed benefit but also removing speed penalties for terrain.
+- **Basic Stone**: Blocks (from cut Cobbled Stone) and Flagstones confer the smallest speed benefit possible.
+- **Good Stone**: Slabs and Large Slabs confer a slightly greater benefit than Flagstones.
 
-**Processed Blocks**
-- Cinderblocks, Fired Bricks, Flyash Blocks, etc.: "Cooked" from powdered/soft components. All convey the same benefit as Good Stone. They may have Foundation Proeprties.
-- Poured Blocks: Made from pouring concrete. This doesn't have all the Foundation Properties of their poured counterparts, but will not return Rubble (or whatever) when picked up. Conveys the same benefit as Good Stone.
+### Processed Blocks
+- **Cinderblocks, Fired Bricks, Flyash Blocks, etc.**: "Cooked" from powdered/soft components. All convey the same benefit as Good Stone. They may have Foundation Proeprties.
+- **Poured Blocks**: Made from pouring concrete. This doesn't have all the Foundation Properties of their poured counterparts, but will not return Rubble (or whatever) when picked up. Conveys the same benefit as Good Stone.
 
-**Poured Flooring**
+### Poured Flooring
 This uses the [Pouring Flooring](https://github.com/Orion351/hidden-worlds/wiki/Pouring-Flooring) system. In short, you place down 'precursor' tiles -- Trench, Rebar Grid, etc. -- and then place/supply a Concrete Mixer next to it to fill it gradually. Poured Foundation can have Foundation Properties that the Block versions above lack, but return Rubble (or whatever) when picked up.
 
 # Structural Intermediates
