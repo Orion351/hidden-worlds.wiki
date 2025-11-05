@@ -13,23 +13,11 @@ As often as possible, they should have at least one use in production, like glas
 There can be a minimal amount of Stone types that have no production use; these are intended to add complexity, and must be used sparingly.
 
 # Flooring and Foundation
-Note: The "Foundation" item from Space Age will be removed, though something equivalent will fill that role.
-
 Hidden Worlds adds several types of Flooring. Some benefit to the Engineer in some way:
 - Movement Speed / lack of terrain movement penalty
 - Crafting Unlock or Bonus (used for progression)
 
-Others -- Foundations -- influence machines placed atop in some way:
-- Allows placement of specific machines (often used for Planet Design Challenges; uses Foundation Properties)
-- Grants a bonus to specific machines (often used for Design Opportunities)
-- Forms a specific type of room (Cleanroom, Space Ship, etc.)
-
-A type of Flooring is considered a Foundation when it can be used for any purpose above.
-
-## Foundation Properties
-All Foundations have some specific combination of Properties. Not all have the Basic property; e.g. Cleanroom Floor has the property (wait for it) Cleanroom-Floor, but it doesn't have the Basic property.
-
-- Property List: Basic, Earthquake Resistant, Heavy Load Bearing, Water Resistant, Corrosion Resistant, Blast Resistant
+Others -- [Foundations](https://github.com/Orion351/hidden-worlds/wiki/Foundations) -- influence machines placed atop in some way.
 
 ## Flooring Types
 **Pure Stone**
@@ -45,5 +33,3 @@ This uses the Foundation Pouring system. In short, you place down 'precursor' ti
 
 # Structural Intermediates
 These items may also be used as Flooring, but they are intended to be intermediates to building entities. Generally, this involves a shaped stone -- a Brick, Block or Slab -- that has been combined with some type of fixative like Mortar or Cement. It's also possible to add metal reinforcement for more advanced properties. Lastly, there are Poured Block options available, too.
-
-
