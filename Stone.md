@@ -49,23 +49,28 @@ Stones come in several Types and Shapes.
 
 Flagstone, Gravel, Cobble, Large Slab, Slab and Blocks can be used for decorative Flooring.
 
+### Cutting Stone
 Cutting Unrefined shapes yields Refined shapes as follows:
-Large Boulder -> Large Stone Wheel
-Boulder -> Large Slab
-Flagstone -> Slab
-Cobble -> Block
+- Large Boulder -> Large Stone Wheel
+- Boulder -> Large Slab
+- Flagstone -> Slab
+- Cobble -> Block
 
+### Crushing Stone
 Crushing something makes it one size smaller, and removes any 'cut'-ness as follows:
-Large Boundler or Large Stone Wheel -> Boulder
-Boulder or Large Slab -> Flagstone
-Flagstone or Slab -> Cobble
-Cobble or Block -> Gravel
+- Large Boundler or Large Stone Wheel -> Boulder
+- Boulder or Large Slab -> Flagstone
+- Flagstone or Slab -> Cobble
+- Cobble or Block -> Gravel
 
+### Stone Milling
 Stone Milling can only be done to Gravel or smaller as follows:
-Gravel -> Sand
-Sand -> Powder
+- Gravel -> Sand
+- Sand -> Powder
 
 Large Stone Wheels are used to craft Stone Millers.
+
+There's no way to 'build back up' -- as in, you can't make Sand into Gravel or whatever.
 
 ## Cooked Bricks and Blocks
 Mix the ingredients to form a precursor intermediate (Firebrick Clay Lump, Flyash Powder, etc.), and shove in some sort of Furnace to cook into a Brick or Block.
