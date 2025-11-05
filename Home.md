@@ -2,8 +2,12 @@
 
 # Systems
 - Environmental: [Wind](https://github.com/Orion351/hidden-worlds/wiki/System-%E2%80%90-Wind) | [Earthquake](https://github.com/Orion351/hidden-worlds/wiki/Earthquakes) | Flooding | Locusts
-- Gameplay: [Torque](https://github.com/Orion351/hidden-worlds/wiki/Torque) | [Cleanroom](https://github.com/Orion351/hidden-worlds/wiki/Cleanrooms) | [Pouring Flooring](https://github.com/Orion351/hidden-worlds/wiki/Pouring-Flooring) | Machine Shop | Space Exploration | Terrestrial Exploration
-- Space: [Large Object Collection]
+- Gameplay: 
+	- Systems: [Torque](https://github.com/Orion351/hidden-worlds/wiki/Torque) | [Pouring Flooring](https://github.com/Orion351/hidden-worlds/wiki/Pouring-Flooring)
+	- Rooms: [Cleanroom](https://github.com/Orion351/hidden-worlds/wiki/Cleanrooms) | Machine Shop 
+	- Technology: Research | Space Exploration | Terrestrial Exploration
+- Space: 
+	- Systems: [Large Object Collection]
 	- Gravity: [Zero-G](https://github.com/Orion351/hidden-worlds/wiki/Zero%E2%80%90G) | [Centrifugal Gravity](https://github.com/Orion351/hidden-worlds/wiki/Centrifugal-Gravity)
 	- Components: [Flexidock/Flexiport](https://github.com/Orion351/hidden-worlds/wiki/Flexidoc)
 	- [Starmap](https://github.com/Orion351/hidden-worlds/wiki/Starmap)
