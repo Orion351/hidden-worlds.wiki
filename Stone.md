@@ -29,7 +29,7 @@ Others -- [Foundations](https://github.com/Orion351/hidden-worlds/wiki/Foundatio
 - Cinderblocks, Fired Bricks, Flyash Blocks, etc.: All convey a modest benefit to Flagstones. These may have Foundation Properties.
 
 **Poured Flooring**
-This uses the Foundation Pouring system. In short, you place down 'precursor' tiles -- Trench, Rebar Grid, etc. -- and then place some sort of Cement Pourer next to it to fill it gradually. See Pouring.
+This uses the Foundation Pouring system. In short, you place down 'precursor' tiles -- Trench, Rebar Grid, etc. -- and then place some sort of Cement Pourer next to it to fill it gradually. See [Pouring Flooring](https://github.com/Orion351/hidden-worlds/wiki/Pouring-Flooring).
 
 # Structural Intermediates
 These items may also be used as Flooring, but they are intended to be intermediates to building entities. Generally, this involves a shaped stone -- a Brick, Block or Slab -- that has been combined with some type of fixative like Mortar or Cement. It's also possible to add metal reinforcement for more advanced properties. Lastly, there are Poured Block options available, too.
