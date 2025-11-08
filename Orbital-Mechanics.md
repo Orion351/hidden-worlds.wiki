@@ -49,5 +49,5 @@ All Stars and non-Black Hole Solar Remnants generate titanic amounts of heat. St
 
 A Thermal Channel is an entity that will absorb and transfer heat from the CB AND the entities on the surface to itself, and from itself to some sort of sink. To do this, the station must be supplied with cold, large asteroids from elsewhere in the system that, once they heat and melt, are fired either into the CB's gravity well (cheap), or towards a target at another Space Location (takes a lot of power, has a long flight time, but can be used either as a weapon or a heat source if 'caught' by a Space Station). Without this, the entities on the Station will themselves melt and be destroyed.
 
-Around Stars (not Solar Remnants), Solar Flares can happen randomly, and these will influence all Stations in orbit regardless of Orbital Distance. Thus, it's wise to have adequate Thermal Channels to combat these random events.
+Around Stars (not Solar Remnants), Solar Flares can happen randomly, and these will influence all Space surfaces (ships, platforms, station, etc.) in orbit regardless of Orbital Distance. Thus, it's wise to have adequate Thermal Channels to combat these random events.
 
