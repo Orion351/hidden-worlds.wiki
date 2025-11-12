@@ -1,5 +1,5 @@
 # Overview
-When Space Stations, Ships, and Platforms are at a Space Location (SL) with a Gravity Well, they must enter its Orbit.
+When Space Farers (Stations, Ships, and Platforms, etc.) are at a Space Location (SL) with a Celestial Body (CB) with a Gravity Well, they must enter its Orbit.
 
 The player can control the Orbital Distance and Orbital Speed, which influence interactions with the CB's properties.
 
