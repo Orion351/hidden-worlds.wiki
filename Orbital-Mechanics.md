@@ -4,7 +4,7 @@ When Space Stations, Ships, and Platforms are at a Space Location (SL) with a Gr
 The player can control the Orbital Distance and Orbital Speed, which influence interactions with the CB's properties.
 
 # Orbit Properties
-### Orbital Distance (player controlled)
+### Orbital Distance (player controlled)asdf
 When a Station is orbiting a Celestial Body (CB), it has an Orbital Distance, which is the distance from the surface to the Station. This will influence the Orbital Period and the intensity of Gravity Well, Magnetic Field and Solar Thermals (when applicable) that interacts with the Station; the lower, the more intense the effects.
 
 ### Orbital Speed (player controlled)
