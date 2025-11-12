@@ -9,7 +9,7 @@ There are several properties that determine how Space Stations work. Some are in
 Each CB will have characteristics that interact with orbiting entities. For example, only Stars and some Solar Remnants have Solar Thermals, whereas Planets, Moons, and Black Holes do not. See [Orbital Mechanics](https://github.com/Orion351/hidden-worlds/wiki/Orbital-Mechanics).
 
 ## Inherent Gravity
-For ~~design~~ gameplay simplicity, there are two categories of Inherent Gravity: [Zero-G](https://github.com/Orion351/hidden-worlds/wiki/Zero%E2%80%90G) and Centrifugal Gravity.
+For ~~design~~ gameplay simplicity, there are two categories of Inherent Gravity: [Zero-G](https://github.com/Orion351/hidden-worlds/wiki/Zero%E2%80%90G) and [Centrifugal Gravity](https://github.com/Orion351/hidden-worlds/wiki/Centrifugal-Gravity).
 
 # Design Questions
 - How should Thermal Channels operate? My instinct is to have two processes, a challenging early-game process, and an easier late-game process.
