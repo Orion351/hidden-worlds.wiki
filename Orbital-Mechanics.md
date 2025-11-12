@@ -1,11 +1,13 @@
 # Overview
 When Space Farers (Stations, Ships, and Platforms, etc.) are at a Space Location (SL) with a Celestial Body (CB) with a Gravity Well, they must enter its Orbit.
 
-The player can control the Orbital Distance and Orbital Speed, which influence interactions with the CB's properties.
-
 # Orbit Properties
+The player can control the Orbital Distance and Orbital Speed of Stations in orbit of a CB, which influence interactions with the CB's properties.
+
+Ships and Platforms do not use this mechanic directly. They are assumed to be 'at safe orbital distance' unless traveling to a Space Station, where they follow the rules of the station.
+
 ### Orbital Distance (player controlled)
-When a Station is orbiting a Celestial Body (CB), it has an Orbital Distance, which is the distance from the surface to the Station. This will influence the Orbital Period and the intensity of Gravity Well, Magnetic Field and Solar Thermals (when applicable) that interacts with the Station; the lower, the more intense the effects.
+Stations orbiting a CB have an Orbital Distance, which is the distance from the surface to the Station. This will influence the Orbital Period and the intensity of Gravity Well, Magnetic Field and Solar Thermals (when applicable) that interacts with the Station; the lower, the more intense the effects.
 
 ### Orbital Speed (player controlled)
 This is how quickly the Station is moving around the orbit of the CB. It influences the rate at which Asteroids spawn.
