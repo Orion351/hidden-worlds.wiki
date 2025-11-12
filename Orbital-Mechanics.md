@@ -34,7 +34,7 @@ Magnetic Loopers serve to protect a Space Farer from the destructive Magnetic Fi
 Each Magnetic Looper contributes to an overall Magnetic Resistance score for the Surface. If the Magnetic Resistance score is insufficient to counteract the surge, then the Magnetic Loopers begin taking damage, which can destroy them and cause a cascade failure.
 
 ### Space Flatteners
-Space Flatteners serve to protect a Space Farer from the distortions of bent space around heavy CBs. Stars and Solar Remnants all require Space Flatteners in order to survive locally.
+Space Flatteners serve to protect a Space Farer from the distortions of bent space around heavy CBs. Stars and Solar Remnants all require Space Flatteners for orbiting Farers to survive locally.
 
 Space Flatteners can be placed on a Surface directly (one per surface), or sent to the CB to form a Network (one per CB). 
 
