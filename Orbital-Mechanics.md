@@ -24,7 +24,7 @@ All CBs larger than Moons have a Gravity Well -- the driving force behind Gate t
 All Stars and non-Black Hole Solar Remnants generate titanic amounts of heat. Stations can be set in a safe orbit such that they are not affected by the constant Solar Thermals. However, Solar Thermal energy represents a tremendous source of energy that, to harvest, involves sinking a Station into lower orbits. To survive and harvest this energy in Low Orbit, Surfaces need Thermal Channels.
 
 # Celestial Body Interactions
-## Magnetic Loopers
+### Magnetic Loopers
 Magnetic Loopers serve to protect a Space Farer from the destructive Magnetic Fields of CBs. They require Power to operate.
 
 **Ambient Damage**: When a Space Farer is at a CB with a destructive Magnetic Field, it will attempt to rip the Farer apart (using Fulgora's lightning system in an unending storm). Mangetic Loopers are large entities that are placed on surfaces, and they have a circular area around them that they protect. There must be an even number of Mangetic Loopers, or [something bad happens]. Unprotected areas are vulnerable to being obliterated, potentially destroying the Farer entirely.
@@ -33,7 +33,7 @@ Magnetic Loopers serve to protect a Space Farer from the destructive Magnetic Fi
 
 Each Magnetic Looper contributes to an overall Magnetic Resistance score for the Surface. If the Magnetic Resistance score is insufficient to counteract the surge, then the Magnetic Loopers begin taking damage, which can destroy them and cause a cascade failure.
 
-## Space Flatteners
+### Space Flatteners
 Space Flatteners serve to protect a Space Farer from the distortions of bent space around heavy CBs. Stars and Solar Remnants all require Space Flatteners in order to survive locally.
 
 Space Flatteners can be placed on a Surface directly (one per surface), or sent to the CB to form a Network (one per CB). 
@@ -53,7 +53,7 @@ If a Space Platform or Space Ship arrives at such a locatoin without a complete 
 **Space Stations**
 Space Stations can't be built at CBs that require a Network before the Network is built. Once completed, construction of the Station can proceed as normal.
 
-## Thermal Channels
+### Thermal Channels
 All Stars and non-Black Hole Solar Remnants generate titanic amounts of heat. Stations can be set in a safe orbit such that they are not affected by the constant Solar Thermals. However, Solar Thermal energy represents a tremendous source of energy that, to harvest, involves sinking a Station into lower orbits. To survive and harvest this energy in Low Orbit, Surfaces need Thermal Channels.
 
 A Thermal Channel is an entity that will absorb and transfer heat from the CB AND the entities on the surface to itself, and from itself to some sort of sink. To do this, the station must be supplied with cold, large asteroids from elsewhere in the system that, once they heat and melt, are fired either into the CB's gravity well (cheap), or towards a target at another Space Location (takes a lot of power, has a long flight time, but can be used either as a weapon or a heat source if 'caught' by a Space Station). Without this, the entities on the Station will themselves melt and be destroyed.
