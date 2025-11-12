@@ -25,9 +25,9 @@ All Stars and non-Black Hole Solar Remnants generate titanic amounts of heat. St
 
 # Celestial Body Interactions
 ### Magnetic Loopers
-Magnetic Loopers serve to protect a Space Farer from the destructive Magnetic Fields of CBs. They require Power to operate.
+Magnetic Loopers serve to protect a Space Farer from the destructive Magnetic Fields of CBs. Mangetic Loopers are large entities that are placed on surfaces, and they require Power to operate.
 
-**Ambient Damage**: When a Space Farer is at a CB with a destructive Magnetic Field, it will attempt to rip the Farer apart (using Fulgora's lightning system in an unending storm). Mangetic Loopers are large entities that are placed on surfaces, and they have a circular area around them that they protect. There must be an even number of Mangetic Loopers, or [something bad happens]. Unprotected areas are vulnerable to being obliterated, potentially destroying the Farer entirely.
+**Ambient Damage**: When a Space Farer is at a CB with a destructive Magnetic Field, it will attempt to rip the Farer apart (using Fulgora's lightning system in an unending storm). and they have a circular area around them that they protect. There must be an even number of Mangetic Loopers, or [something bad happens]. Unprotected areas are vulnerable to being obliterated, potentially destroying the Farer entirely.
 
 **Starquakes**: All non-Black Hole Solar Remnants can undergo Starquakes; Neutron Star Starquakes are the most violent. These cause a sudden, unpredictable surge in the Magnetic Field. 
 
