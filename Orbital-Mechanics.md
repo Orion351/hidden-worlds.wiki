@@ -25,6 +25,8 @@ All CBs larger than Moons have a Gravity Well -- the driving force behind Gate t
 ### Solar Thermals
 All Stars and non-Black Hole Solar Remnants generate titanic amounts of heat. Stations can be set in a safe orbit such that they are not affected by the constant Solar Thermals. However, Solar Thermal energy represents a tremendous source of energy that, to harvest, involves sinking a Station into lower orbits. To survive and harvest this energy in Low Orbit, Surfaces need Thermal Channels.
 
+This mechanic interacts directly with the Orbital Distance and Orbital Speed properties of a Station.
+
 # Celestial Body Interactions
 ### Magnetic Loopers
 Magnetic Loopers serve to protect a Space Farer from the destructive Magnetic Fields of CBs. Mangetic Loopers are large entities that are placed on surfaces, and they require Power to operate.
@@ -56,12 +58,18 @@ If a Space Platform or Space Ship arrives at such a locatoin without a complete 
 Space Stations can't be built at CBs that require a Network before the Network is built. Once completed, construction of the Station can proceed as normal.
 
 ### Thermal Channels
-All Stars and non-Black Hole Solar Remnants generate titanic amounts of heat. Stations can be set in a safe orbit such that they are not affected by the constant Solar Thermals. However, Solar Thermal energy represents a tremendous source of energy that, to harvest, involves sinking a Station into lower orbits. To survive and harvest this energy in Low Orbit, Surfaces need Thermal Channels.
+When a Station is low enough in orbit around a hot CB, it begins absorbing Thermal energy. This means that all entities on its surface will begin growing warm. This progresses in stages: 
+- Tolerable (entity is warm but no gameplay effects)
+- Overheating (slowing more as temp rises)
+- Stalled (does not function at all)
+- Melting (starts to take damage, continues until destroyed)
 
-A Thermal Channel is an entity that will absorb and transfer heat from the CB AND the entities on the surface to itself, and from itself to some sort of sink. To do this, the station must be supplied with cold, large asteroids from elsewhere in the system that, once they heat and melt, are fired either into the CB's gravity well (cheap), or towards a target at another Space Location (takes a lot of power, has a long flight time, but can be used either as a weapon or a heat source if 'caught' by a Space Station). Without this, the entities on the Station will themselves melt and be destroyed.
+A Thermal Channel is an entity that will absorb and transfer heat from nearby entities on the Surface to itself, and from itself to some sort of sink. To do this, the station must be supplied with cold, large asteroids from elsewhere in the system that, once they heat and melt, are fired either into the CB's gravity well (cheap), or towards a target at another Space Location (takes a lot of power, has a long flight time, but can be used either as a weapon or a heat source if 'caught' by a Space Station).
 
-Around Stars (not Solar Remnants), Solar Flares can happen randomly, and these will influence all Space surfaces (ships, platforms, station, etc.) in orbit regardless of Orbital Distance. Thus, it's wise to have adequate Thermal Channels to combat these random events.
+**Solar Flares**: Around Stars (not Solar Remnants), Solar Flares can happen randomly, and these will influence a random collection of orbiting Space Farers regardless of Orbital Distance. Thus, it's wise to have adequate Thermal Channels to combat these random events.
 
 # Design Questions
 - Is it possible to change 'gravity_pull' for a CB such that it increases the efficiency of ships flying to/from the CB as a Space Flattener Network grows? If so, there can be two thresholds to meet when building a Network: Minimal Network (just enough to protect a Space Platform and enable Space Farers to travel to/from the CB), and Complete Network (Minimizes the Gravity Pull for ships leaving the station).
 - If there are an odd number of Magnetic Loopers, what happens? Does one fail? Do all fail? Is the Farer just temporarily vulnerable to Starquakes? This is an interesting design constraint, but it needs to be balanced.
+- Should there be a structural kind of Thermal Channel that does not require a stream of cold Asteroids -- like a thermal 'space elevator' or something? Should there be a way to loop Asteroids back down once they cool in a perpetual cycle? What happens if you "Gate" a Hot Asteroid Projectile?
+- How should Thermal Channels on mobile Space Farers work?
