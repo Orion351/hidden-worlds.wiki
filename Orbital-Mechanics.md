@@ -4,20 +4,20 @@ When Space Stations, Ships, and Platforms are at a Space Location (SL) with a Gr
 The player can control the Orbital Distance and Orbital Speed, which influence interactions with the CB's properties.
 
 # Orbit Properties
-**Orbital Distance** (player controlled):
+### Orbital Distance (player controlled)
 When a Station is orbiting a Celestial Body (CB), it has an Orbital Distance, which is the distance from the surface to the Station. This will influence the Orbital Period and the intensity of Gravity Well, Magnetic Field and Solar Thermals (when applicable) that interacts with the Station; the lower, the more intense the effects.
 
-**Orbital Speed** (player controlled):
+### Orbital Speed (player controlled)
 This is how quickly the Station is moving around the orbit of the CB. It influences the rate at which Asteroids spawn.
 
-**Orbital Period** (derived):
+### Orbital Period (derived)
 This is how long it takes for the Station to revolve once around the CB, and is influenced by the Orbital Distance and Orbit Speed.
 
 # Celestial Body Properties
 ### Magnetic Field
 All Solar CBs -- Stars and all Solar Remnants -- have a destructively powerful Magnetic Field that influences everything at that Location. These require Magnetic Loopers to address.
 
-### Gravity
+### Gravity Well
 All CBs larger than Moons have a Gravity Well -- the driving force behind Gate technology -- but only ones larger than small Stars or small Solar Remnants need addressing with Space Flatteners and Space Flattener Networks.
 
 ### Solar Thermals
