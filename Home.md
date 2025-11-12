@@ -11,7 +11,7 @@
 	- Gravity: [Zero-G](https://github.com/Orion351/hidden-worlds/wiki/Zero%E2%80%90G) | [Centrifugal Gravity](https://github.com/Orion351/hidden-worlds/wiki/Centrifugal-Gravity)
 	- Components: [Flexidock/Flexiport](https://github.com/Orion351/hidden-worlds/wiki/Flexidoc)
 	- [Starmap](https://github.com/Orion351/hidden-worlds/wiki/Starmap)
-	- Structures: Space Stations | [Space Ships](https://github.com/Orion351/hidden-worlds/wiki/Space-Ships)
+	- Structures: [Space Stations](https://github.com/Orion351/hidden-worlds/wiki/Space-Stations) | [Space Ships](https://github.com/Orion351/hidden-worlds/wiki/Space-Ships)
 	- Megastructures: Dyson Ring | Habitable Ring | Gates
 - Domains:
 	- Basic: [Stone](https://github.com/Orion351/hidden-worlds/wiki/Stone) | Wood | Metal | Ceramics
