@@ -14,13 +14,13 @@ This is how quickly the Station is moving around the orbit of the CB. It influen
 This is how long it takes for the Station to revolve once around the CB, and is influenced by the Orbital Distance and Orbit Speed.
 
 # Celestial Body Properties
-## Magnetic Field
+### Magnetic Field
 All Solar CBs -- Stars and all Solar Remnants -- have a destructively powerful Magnetic Field that influences everything at that Location. These require Magnetic Loopers to address.
 
-## Gravity
+### Gravity
 All CBs larger than Moons have a Gravity Well -- the driving force behind Gate technology -- but only ones larger than small Stars or small Solar Remnants need addressing with Space Flatteners and Space Flattener Networks.
 
-## Solar Thermals
+### Solar Thermals
 All Stars and non-Black Hole Solar Remnants generate titanic amounts of heat. Stations can be set in a safe orbit such that they are not affected by the constant Solar Thermals. However, Solar Thermal energy represents a tremendous source of energy that, to harvest, involves sinking a Station into lower orbits. To survive and harvest this energy in Low Orbit, Surfaces need Thermal Channels.
 
 # Celestial Body Interactions
