@@ -61,7 +61,7 @@ Space Stations can't be built at CBs that require a Network before the Network i
 When a Station is low enough in orbit around a hot CB, it begins absorbing Thermal energy. This means that all entities on its surface will begin growing warm. This progresses in stages: 
 - Tolerable (entity is warm but no gameplay effects)
 - Overheating (slowing more as temp rises)
-- Stalled (does not function at all)
+- Seized (does not function at all)
 - Melting (starts to take damage, continues until destroyed)
 
 A Thermal Channel is an entity that will absorb and transfer heat from nearby entities on the Surface to itself, and from itself to some sort of sink. To do this, the station must be supplied with cold, large asteroids from elsewhere in the system that, once they heat and melt, are fired either into the CB's gravity well (cheap), or towards a target at another Space Location (takes a lot of power, has a long flight time, but can be used either as a weapon or a heat source if 'caught' by a Space Station).
