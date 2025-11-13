@@ -9,7 +9,7 @@ Space Ships have several systems that must be up and running in order to be succ
 - Thrusters:
 - Life Support:
 - Door Control:
-- Engines:
+- Power Generator:
 - Docking:
 - Cargo Storage:
 - Cargo Exchanging:
