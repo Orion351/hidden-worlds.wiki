@@ -32,6 +32,9 @@
 	- Galactic Core:
 	- Asteroid Belts:
 
+# Lore
+[Broken Toys - Prologue](https://archiveofourown.org/works/67775266)
+
 # Addons
 - Internal: [Piles of Stuff] [Effect Areas] [NPC Dialogue] [Starmap]
 
