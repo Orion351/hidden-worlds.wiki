@@ -43,7 +43,7 @@ List of properties will come soon.
 # Processing
 ## Stone
 Stones come in several Types and Shapes.
-- **Types**: Calcite, Granite, Marble, Shale, etc.
+- **Types**: Calcite, Granite, Marble, Shale, Feldspar, Quartzite, Dolomite, Limestone, Basalt, Gneiss, Gabbro, Onyx, Obsidian, Pumice, Peridotite, Sovite, Chalk, Chert, Flint, Jaspar
 - **Unrefined Shapes**: Large Boulder, Boulder, Flagstone, Cobble, Gravel, Sand, Powder
 - **Refined Shapes**: Large Stone Wheel, Large Slab, Slab, Block
 
