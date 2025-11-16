@@ -37,6 +37,7 @@ This works with the Habitable Areas system. It is comprised of several things: A
    - Decompress Spent / Breathable Air: Empties Compressed Spent / Breathable Air and produces Spent / Breathable Air and an Empty Air Canister.
    - Compress Spent / Breathable Air: Fills a Compressed Spent / Breathable Air from Spent / Breathable Air and a Empty Air Canister.
 - Atmosphere Vent: Pipes to move pressurized atmophere gasses in Space.
+- Wall vent: Styled artistically as a wall, it's a valve Pipe that traps Air in itself to be consumed by the Air System.
 - Air Canisters: Barrels, basically. Empty Air Canister, Compressed Spent / Breathable Air Canisters
 - Fluids: Breathable Air, Spent Air.
 - Scrub Filter: A consumable item that is used in filtering air. It's consumed by not being returned after soem filtering processes.
