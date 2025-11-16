@@ -27,7 +27,7 @@ This is a combination of several entities designed to protect the Ship from Spac
 - Scanner: A bright, directional light designed to highlight and target Particulates.
 
 ### Thrusters:
-These behave as normal, but require some sort of "Can Fly" signal in some way from the other systems.
+These behave as normal, but require some sort of "Can Fly" signal in some way from the other systems. Further, they must be symmetrically placed.
 
 ### Life Support:
 This works with the Habitable Areas system. It is comprised of several things: An Air Scrubber, Air Comrpessor, and Atmosphere Vents, along with supporting items.
