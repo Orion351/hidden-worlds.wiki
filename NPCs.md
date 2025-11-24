@@ -17,6 +17,20 @@ Health / Regen formula
 Crafting speed
 etc.
 
+### Working Stats
+NPCs have two special stats: Focus and Stamina. They both regenerate over time. Each Task they do -- moving, combat, production, etc. -- depletes some amount of Focus and Stamina. When they don't have enough to complete a task, they will Wait for a time before continuing.
+
+They also have Food and Sleep bars. They will not stop working when they are depleted, and they will not die of starvation or sleep deprivation. But their Focus and Stamina will regenerate very slowly, and cap at fractions of their full, normal value. Being Fed and Rested will eliminate both caps. Better Food will offer a Stamina Total bonus and confer faster regen. Better Quarters will offer a Focus Total bonus and convey faster regen.
+
+### Preferences
+Each NPC has Food and Quarter preferences. 
+
+Each Food has a Food Category, like Vegetable, Meat, etc. They also have Food Bonuses.
+
+Let's make a minigame where you can decorate the quarters of NPCs because WHAT IS HAPPENING TO THIS MOD
+
+### Food
+
 # Behaviors
 ### Movement
 The Player can make various location collections to give orders to NPCs.
@@ -34,14 +48,18 @@ NPCs can be commanded to:
 
 The interface for this should be quick and seamless. If you want an NPC to do something:
 1) Move to within interaction range of the NPC and click on them.
-2) Click on the "Move" option.
+2) Click on the "Move" Dialogue option.
 3) Set up destinations in a sensible way. Save/Load from Presets at this stage.
 4) Click Go!
 
-For Dialogue, NPCs can:
-- Have Conversations (a single branch of Dialogue)
-- Present Dialogue Choices
-- Exchange Inventory
+### Talk
+For Dialogue, NPCs can have Conversations. This accesses the Game, World, Surface, and their own Blackboards. Items can be exchanged, dialogue can branch, and virtually anything can happen.
+
+### Combat
+NPCs can be told to attack enemies or defend friendlies. They can be equipped with weapons and ammo. They can be told to resupply from specific Entities.
+
+### Automation
+NPCs can be told to craft items, place / tear down entities, move items, mine / harvest resources, or do other useful logistical tasks. They are limited only by their Focus and Stamina, which regenerate over time. Food and Rest helps with this.
 
 more to come
 - Unlock Recipes / Technologies
