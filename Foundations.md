@@ -4,7 +4,7 @@ Note: The "Foundation" item from Space Age will be removed, though something equ
 Foundations are a special type of Flooring that influence structures built atop them in the following ways:
 - Allows placement of specific machines (often used for Planet Design Challenges; uses Foundation Properties)
 - Forms a specific type of room ([Cleanroom](https://github.com/Orion351/hidden-worlds/wiki/Cleanrooms), [Spaceship Section](https://github.com/Orion351/hidden-worlds/wiki/Habitable-Area-(Space)), etc.)
-- Forms a specific type of area (Earthquake-Proof Island, "bonus" area, Negate Surface Restrictions, etc.)
+- Forms a specific type of area ([Earthquake](https://github.com/Orion351/hidden-worlds/wiki/Earthquakes)-Proof Island, "bonus" area, Negate Surface Restrictions, etc.)
 - Build on normally unbuildable terrain (Water, Oil Ocean, etc., like vanila Foundations)
 
 A type of Flooring is considered a Foundation when it can be used for any purpose above.
