@@ -1,5 +1,5 @@
 # Overview
-A Dock is a reserved area that facilitates holding Large Objects and Space Ships in place for processing, moving, and other logistical tasks. See Large Object Logistics and Ship Docking.
+A Dock is a reserved area that facilitates holding Large Objects and Space Ships in place for processing, moving, and other logistical tasks. See [Large Object Logistics](https://github.com/Orion351/hidden-worlds/wiki/Large-Object-Logistics) and Ship Docking.
 
 # Dock
 A Dock is an Area formed when certain criteria are met.
