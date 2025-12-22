@@ -1,6 +1,11 @@
 # Quick Links
 
 # Systems
+- Libraries:
+	- Starmap
+	- Area of Effect
+	- NPCs
+
 - Environmental Challenges: [Wind](https://github.com/Orion351/hidden-worlds/wiki/System-%E2%80%90-Wind) | [Earthquake](https://github.com/Orion351/hidden-worlds/wiki/Earthquakes) | Flooding | Locusts
 - Gameplay: 
 	- Systems: [Torque](https://github.com/Orion351/hidden-worlds/wiki/Torque) | [Pouring Flooring](https://github.com/Orion351/hidden-worlds/wiki/Pouring-Flooring) | [Piles of Stuff](https://github.com/Orion351/hidden-worlds/wiki/Piles-of-Stuff)
