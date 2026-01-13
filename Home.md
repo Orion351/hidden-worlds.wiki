@@ -2,7 +2,7 @@
 
 # Systems
 - Libraries:
-	- Starmap
+	- [Starmap](https://github.com/Orion351/hidden-worlds/wiki/Starmap-(lib))
 	- Area of Effect
 	- NPCs
 
