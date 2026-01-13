@@ -12,7 +12,7 @@
 	- Rooms: [Cleanroom](https://github.com/Orion351/hidden-worlds/wiki/Cleanrooms) | Machine Shop 
 	- Technology: Research | Space Exploration | Terrestrial Exploration
 - Space: 
-	- Systems: [Orbital Mechanics](https://github.com/Orion351/hidden-worlds/wiki/Orbital-Mechanics) | [Habitable Area](https://github.com/Orion351/hidden-worlds/wiki/Habitable-Area-(Space)) | Large Object Collection
+	- Systems: [Orbital Mechanics](https://github.com/Orion351/hidden-worlds/wiki/Orbital-Mechanics) | [Habitable Area](https://github.com/Orion351/hidden-worlds/wiki/Habitable-Area-(Space)) | [Large Object Logistics](https://github.com/Orion351/hidden-worlds/wiki/Large-Object-Logistics)
 	- Gravity: [Zero-G](https://github.com/Orion351/hidden-worlds/wiki/Zero%E2%80%90G) | [Centrifugal Gravity](https://github.com/Orion351/hidden-worlds/wiki/Centrifugal-Gravity)
 	- Components: [Flexidock/Flexiport](https://github.com/Orion351/hidden-worlds/wiki/Flexidoc)
 	- [Starmap](https://github.com/Orion351/hidden-worlds/wiki/Starmap)
