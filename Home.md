@@ -3,7 +3,7 @@
 # Systems
 - Libraries:
 	- [Starmap](https://github.com/Orion351/hidden-worlds/wiki/Starmap-(lib))
-	- Area of Effect
+	- [Area of Effects](https://github.com/Orion351/hidden-worlds/wiki/Area-of-Effects-(lib))
 	- NPCs
 
 - Environmental Challenges: [Wind](https://github.com/Orion351/hidden-worlds/wiki/System-%E2%80%90-Wind) | [Earthquake](https://github.com/Orion351/hidden-worlds/wiki/Earthquakes) | Flooding | Locusts
