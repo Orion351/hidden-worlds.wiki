@@ -9,7 +9,7 @@
 - Environmental Challenges: [Wind](https://github.com/Orion351/hidden-worlds/wiki/System-%E2%80%90-Wind) | [Earthquake](https://github.com/Orion351/hidden-worlds/wiki/Earthquakes) | Flooding | Locusts
 - Gameplay: 
 	- Systems: [Torque](https://github.com/Orion351/hidden-worlds/wiki/Torque) | [Pouring Flooring](https://github.com/Orion351/hidden-worlds/wiki/Pouring-Flooring) | [Piles of Stuff](https://github.com/Orion351/hidden-worlds/wiki/Piles-of-Stuff)
-	- Rooms: [Cleanroom](https://github.com/Orion351/hidden-worlds/wiki/Cleanrooms) | Machine Shop 
+	- Rooms: [Cleanroom](https://github.com/Orion351/hidden-worlds/wiki/Cleanrooms) | [Machine Shop ](https://github.com/Orion351/hidden-worlds/wiki/Machine-Shop)
 	- Technology: Research | Space Exploration | Terrestrial Exploration
 - Space: 
 	- Systems: [Orbital Mechanics](https://github.com/Orion351/hidden-worlds/wiki/Orbital-Mechanics) | [Habitable Area](https://github.com/Orion351/hidden-worlds/wiki/Habitable-Area-(Space)) | [Large Object Logistics](https://github.com/Orion351/hidden-worlds/wiki/Large-Object-Logistics)
