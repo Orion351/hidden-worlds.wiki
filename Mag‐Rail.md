@@ -1,0 +1,4 @@
+# Overview
+The Mag-Rail something meant to replace conveyor belts in space. They are rails that can only have a single 2x1 (wide, not long) 'train' on it called a Mag-Car. The Mag-Car has ONE inventory slot, cannot link with other Mag-Cars, uses no fuel, has a VERY high top speed, de/accelerates VERY fast. As a stretch goal, we can limit the types of conditions that can be used when making their train schedules.
+
+The mental image I have of this is a bunch of Mag-Cars zipping around a network of tracks that move goods around on the space platform, quickly and elegantly. It ought to be satisfying to look at.
