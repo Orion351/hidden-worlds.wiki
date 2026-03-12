@@ -18,7 +18,7 @@
 	- [Starmap](https://github.com/Orion351/hidden-worlds/wiki/Starmap)
 	- Structures: [Space Stations](https://github.com/Orion351/hidden-worlds/wiki/Space-Stations) | [Space Ships](https://github.com/Orion351/hidden-worlds/wiki/Space-Ships)
 	- Megastructures: Dyson Ring | Habitable Ring | Gates
-	- Logistics: Mag-Rail
+	- Logistics: [Mag-Rail](https://github.com/Orion351/hidden-worlds/wiki/Mag%E2%80%90Rail)
 - Domains:
 	- Basic: [Stone](https://github.com/Orion351/hidden-worlds/wiki/Stone) | Wood | Metal | Ceramics
 	- Advanced: Alloys | Treated Metals | Plastics
